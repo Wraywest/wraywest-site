@@ -1,0 +1,4233 @@
+{
+  "pages": [
+    {
+      "page": "tools.html",
+      "before_entry_md5": "917a86f613b413f0d9ccac0cd4d44f7f",
+      "after_entry_md5": "62ed5b9e72342a6d55268c82c5fcde88",
+      "bytes_before": 23370,
+      "bytes_after": 23378
+    },
+    {
+      "page": "resources.html",
+      "before_entry_md5": "d7d70ba216c6f0c1a38fb136bae538c9",
+      "after_entry_md5": "439a3e0d09f9ebd8245fee50cd4bc73a",
+      "bytes_before": 44163,
+      "bytes_after": 44213
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "before_entry_md5": "44355480b6f00c07421697cb393e28cc",
+      "after_entry_md5": "e3a7e1f778a716c292c2683de10eb57a",
+      "bytes_before": 52121,
+      "bytes_after": 49127
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "before_entry_md5": "96bfdd25bbbc8a01f5857281565f9219",
+      "after_entry_md5": "d807f2b483e16c5fe155d9ac0af5f621",
+      "bytes_before": 43870,
+      "bytes_after": 42826
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "before_entry_md5": "24d3988185864ebdbe17b6f4d8481920",
+      "after_entry_md5": "e603ec5e5b2c8546a745577b24e6645e",
+      "bytes_before": 69561,
+      "bytes_after": 66870
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "before_entry_md5": "2d7884cdf634bf23b75fee371ed914ef",
+      "after_entry_md5": "db9a5687564f9a7c7271dbcce3e92296",
+      "bytes_before": 31547,
+      "bytes_after": 29601
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "before_entry_md5": "ccb796f6ee5badcc655eeb1f51f41a63",
+      "after_entry_md5": "d8b75426b5f991bba3a2198265f5d625",
+      "bytes_before": 40041,
+      "bytes_after": 39284
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "before_entry_md5": "ca52a150a4184b2ad9e11bba5c601cd1",
+      "after_entry_md5": "91c458c8577362f793118bfe2c5a7b95",
+      "bytes_before": 47166,
+      "bytes_after": 45893
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "before_entry_md5": "a236e2dab6c98ee7f1cb54af0ef9da7d",
+      "after_entry_md5": "3cfb05934aae587a26743b2e9a4c150f",
+      "bytes_before": 48910,
+      "bytes_after": 46347
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "before_entry_md5": "e82d95317b5b9a5b4ba0eb74bba5c29e",
+      "after_entry_md5": "a26a1fc085234c0dfd36ea0c46611043",
+      "bytes_before": 34882,
+      "bytes_after": 33906
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "before_entry_md5": "b82d8194baed40c5c6e5e04334075917",
+      "after_entry_md5": "ccf9f1fc00435c8ee29f2f431a57abd3",
+      "bytes_before": 37786,
+      "bytes_after": 37200
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "before_entry_md5": "fbb67af9a1624fd2991024fdeecbe599",
+      "after_entry_md5": "b33f2b59c272cf360a6c4404103f30d4",
+      "bytes_before": 27549,
+      "bytes_after": 19586
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "before_entry_md5": "36255cf0737bcad01f1779b4fc9dc59b",
+      "after_entry_md5": "3a798398ba6c95cd0960c5c5eca64321",
+      "bytes_before": 33391,
+      "bytes_after": 27021
+    },
+    {
+      "page": "scoring-methodology.html",
+      "before_entry_md5": "619dc1ab13cccd2f2f3e2cf666b95fdb",
+      "after_entry_md5": "bf5b0366c9bd9fe67dcf01e4fac34131",
+      "bytes_before": 6532,
+      "bytes_after": 6562
+    }
+  ],
+  "edits": [
+    {
+      "page": "tools.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "355b1162401fdbd7a5da6aa840b6b005",
+      "text": "The backbone of my daily workflow."
+    },
+    {
+      "page": "resources.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "69e2c4fa8df6e1261dd31d2441a6b264",
+      "text": "Every blog post on WrayWest starts as a Notion outline. It is the closest thing I have to a second brain. Free tier is more than enough for solo creators. Skip the fancy templates from influencers and build your own simple content pipeline first."
+    },
+    {
+      "page": "resources.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "7277dd9ba50b3d16d2e19fa057bc5352",
+      "text": "Not perfect, but cuts my repurposing time from 90 minutes per piece to about 20."
+    },
+    {
+      "page": "resources.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "e8de96c0e7d139b0f8de116b695672b9",
+      "text": "I use it for featured images, social graphics, and lead magnets. Not as polished as Canva, but it pays for itself in roughly 4 months of typical Canva Pro pricing."
+    },
+    {
+      "page": "resources.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "258765203cc21a09bdaec6c24d24ec0d",
+      "text": "Yes. Most tools listed have a free or freemium tier I have tested. Systeme.io, Notion, Kit, TradingView, Robinhood, and Moomoo all have usable free tiers. Make.com has one too, but I have not tried it hands-on."
+    },
+    {
+      "page": "resources.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "ea83a4fcb5787be58c3889485b29a209",
+      "text": "If you are building a creator business around a day job, these are the highest-leverage purchases on the page."
+    },
+    {
+      "page": "resources.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "fd4c53b2352458b068b936efd7195173",
+      "text": "Do you get paid when I click these links?"
+    },
+    {
+      "page": "resources.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "16f862036ab1e860d551b52dae569e52",
+      "text": "Can I use the free versions of these tools?"
+    },
+    {
+      "page": "resources.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "1901e19ee33a7dd1d7c8017d62b530fa",
+      "text": "Which tool should I start with if I only buy one?"
+    },
+    {
+      "page": "resources.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "25aae44f33f432a6fce532b2b3a361ed",
+      "text": "Why do you list non-affiliate tools alongside affiliate ones?"
+    },
+    {
+      "page": "resources.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "bb7192e44a679495da383623e69a3fcc",
+      "text": "How often does this page get updated?"
+    },
+    {
+      "page": "resources.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "557edbd780cca1f27a91ffe318a4d4b5",
+      "text": "What if I want a tool reviewed that is not on this list?"
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "038b5d3db1084031d3a3a2fc03de847a",
+      "text": "In Influencer Marketing Hub, The State of Affiliate Marketing: Benchmark Report 2022 , 57.55% of surveyed affiliate marketers earned below $10,000 a year from affiliate income, while 3.78% earned more than $150,000."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "12ef66a03cc121a794e5ac794ba78b5f",
+      "text": "Two of the platforms above are tightening their free tiers ( Mailchimp dropped to 250 contacts in January 2026 ; Kit raised its Creator plan to $33 a month billed yearly ($39 billed monthly) in September 2025 )."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "7dbc2bff56287eeabcfb101dc43a6411",
+      "text": "The math problem this creates: the median landing page converts at 6.6% across industries ( Unbounce Conversion Benchmark Report Q4 2024 , based on 41,000 pages and 464 million visitors)."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "4790a3f27baa2329c395c349d4e54017",
+      "text": "Affiliate \u201cmake money online\u201d offers typically convert at 0.5-1% ( Optimonk affiliate benchmarks )."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "902ab29fef68fc3601241ab535e89ba8",
+      "text": "Total subscriber result: 65 active subscribers on my best-performing list, with five other lists at near-zero."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "cc938bd7e133c357dbb019da88fecdfc",
+      "text": "Recurring affiliate commissions of 25% (50% for Pro members). Industry context: SaaS affiliate programs average 20-30% recurring ( Rewardful 2025 benchmarks )."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "5a0cba428aea1aaa2219c7e96f95c7c0",
+      "text": ""
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "5a0cba428aea1aaa2219c7e96f95c7c0",
+      "text": ""
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "23e15920d286830c580fef9a67d9e063",
+      "text": "For context on what paid alternatives cost: Facebook ads averaged $27.66 cost-per-lead in 2025, Google averaged $70.11 ( Search Engine Land, 2025 )."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "0ec5be4970cc9cece986b765b1943198",
+      "text": "For context on what paid alternatives cost: Facebook ads averaged $27.66 cost-per-lead in 2025, Google averaged $70.11 ( Search Engine Land, 2025 )."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "58a9fef3a22bbe44ad2f1b97c9709213",
+      "text": "Industry context: 57.55% of surveyed affiliate marketers earned below $10,000 a year (Influencer Marketing Hub, 2022), and LeadsLeap doesn\u2019t change that math."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "848bcd5c95cfceca3c704e5786bc62f1",
+      "text": "Conversion on LeadsLeap traffic exchange runs 0.5-1% for make-money-online offers, versus the 6.6% median landing page conversion across industries reported by Unbounce\u2019s Q4 2024 benchmark."
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "92ca248eef14cb96ff8aed7a4dac8afa",
+      "text": "Is LeadsLeap free forever?"
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "4008b28b128b0218486c2cdcd369b94e",
+      "text": "How much can you actually earn with LeadsLeap?"
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "15ce0446ea4bc341c53e8e934e1dfde3",
+      "text": "LeadsLeap vs Systeme.io: which should I start with?"
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "c066f494382bf7dbd2d1ae6ddff140b3",
+      "text": "Will LeadsLeap traffic actually convert?"
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "7b89c1f8f972824932942b541995dede",
+      "text": "I have generated $14 in new commission off 105 leads."
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "473b0a47e06fbe39ce09052f7c822338",
+      "text": "Its card shows the $810.95 lifetime receipt and the $0.13-per-lead math."
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "7696276059973afa65de02e3d231145a",
+      "text": "which makes it the stronger of the two free-traffic-exchange-adjacent platforms I have tested."
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "66e55a69ac4e7810f32329e721e7e995",
+      "text": "In the most recent activity window, after OLSP restructured the affiliate ledger in May 2026, That works out to roughly $0.13 per lead in the current pipeline."
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f4ca0380ba951e1ac8f0474679580c13",
+      "text": "DemandSage : Creator Economy Statistics 2026 ."
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "action": "faq-filter",
+      "reason": "verification unavailable",
+      "md5": "5e40c6c6f22cfe06ffe279c4b85ee163",
+      "text": "Can I promote products outside the make money online niche?"
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "8d63f5faf24b7720160062c2a210a1bd",
+      "text": "A ClickFunnels Basic + ActiveCampaign + Teachable + AffiliateWP stack runs about $275/mo for what Systeme.io Startup covers at $17 (ClickFunnels pricing per clickfunnels.com/pricing , 2026)."
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "851382631cc14b5f935c5c98d9b940bd",
+      "text": "Pick the tool by what you sell: Kajabi is built for course-first creators selling $500+ programs where the learning experience protects retention (pricing per kajabi.com/pricing , 2026), while Systeme.io wins for funnel-first marketers selling low-ticket products with upsells."
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "c7a2af2fd68c4dcf033d015cf6f27ca4",
+      "text": "Pick the tool by what you sell: Kajabi is built for course-first creators selling $500+ programs where the learning experience protects retention (pricing per kajabi.com/pricing , 2026), while Systeme.io wins for funnel-first marketers sell"
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "b8e21020505c3732d8209c7dabfda33a",
+      "text": "ClickFunnels positions itself as the premium funnel builder and charges premium prices: $127 per month for the Basic plan and $297 for the Pro tier (per clickfunnels.com/pricing , 2026)."
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "ccc0e410abfeea8c54c64c5a6169251b",
+      "text": "It charges $69 per month for Kickstarter, $149 for Basic, and $399 for Pro (per kajabi.com/pricing , 2026)."
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "5a0cba428aea1aaa2219c7e96f95c7c0",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "3e552ff19d49e17b96e11d509a7b33b8",
+      "text": "Kajabi : State of Creators \u201924 Report ."
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6a01f6c294132b37f0483f853406ac85",
+      "text": "HubSpot : Marketing Statistics 2025 ."
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f4ca0380ba951e1ac8f0474679580c13",
+      "text": "DemandSage : Creator Economy Statistics 2026 ."
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "4803c60da088b27b6f76d4d874c4409c",
+      "text": "\u2248 $2,436 saved per year (88%)"
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "4db93d563151758b1e3f210ef169fbb9",
+      "text": "Is Systeme.io really free?"
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "action": "faq-filter",
+      "reason": "verification unavailable",
+      "md5": "1d764c3e3752428bc98545b691c4a249",
+      "text": "How does Systeme.io compare to ClickFunnels?"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "55822a954ad742305196e24e34ba7a76",
+      "text": "DataForSEO is pay-per-lookup, not a subscription: about $0.01 per keyword ($0.01 per task plus $0.0001 per result) with a $50 minimum first deposit and $1 in free credits to test ( DataForSEO pricing )."
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "e2318f4b68bf5cb8554b94ba052b0691",
+      "text": "DataForSEO is pay-per-lookup, not a subscription: about $0.01 per keyword ($0.01 per task plus $0.0001 per result) with a $50 minimum first deposit and $1 in free credits to test ( DataForSEO pricing )."
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "69f368de53745b1970aaa6ea35b47318",
+      "text": "Against the big suites the gap is decisive for burst research: a one-time ~$50-70 for a light user versus Ahrefs Lite at $129/mo ( AEO Engine ) and Semrush Pro at $139.95/mo ( DemandSage ), roughly $1,500-plus a year, billed whether you log in or not."
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "efe670ca4a6aa673aace264c43690dd5",
+      "text": "Against the big suites the gap is decisive for burst research: a one-time ~$50-70 for a light user versus Ahrefs Lite at $129/mo ( AEO Engine ) and Semrush Pro at $139.95/mo ( DemandSage ), roughly $1,500-plus a year, billed whether you log"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "0ec05eae0925b8c9a365369331856366",
+      "text": "If you want a guided, click-and-go interface with interpreted difficulty scores, buy Mangools/KWFinder at ~$29/mo instead ( Mangools ), which narrows the savings."
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6a62dbd5f5e89851417f2a5e71e065ec",
+      "text": "DataForSEO pricing : official pay-as-you-go rates and the $50 minimum: dataforseo.com/pricing"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "924a60f41ebc3f048c753ac53a34ae29",
+      "text": "DataForSEO pricing : official pay-as-you-go rates and the $50 minimum: dataforseo.com/pricing"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "dee53ec8077a6858130a05a08a3d22c1",
+      "text": "Ahrefs 2026 pricing ($129 Lite): AEO Engine"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "9362cf847f7ac2709e92c7279e9b5fbf",
+      "text": "Ahrefs 2026 pricing ($129 Lite): AEO Engine"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6ae9f7cd3218008886dff46090a774e3",
+      "text": "Semrush 2026 pricing ($139.95 Pro): DemandSage"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "235ccf2898b611000b4db8bb3b421b52",
+      "text": "Semrush 2026 pricing ($139.95 Pro): DemandSage"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "3ee85725235f62058e1a35729efe50cb",
+      "text": "Mangools plans (~$29/mo): mangools.com"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "a9d92357d00e405ca8c8ae417697f500",
+      "text": "Mangools plans (~$29/mo): mangools.com"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "0c4a8db386dc18e3287789ed8310276c",
+      "text": "Orbit Media 2025 Blogger Survey : 21% of bloggers report strong results (808 respondents): Orbit Media"
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "6736637d6a221a6c0f500eafa6236efc",
+      "text": "Orbit Media 2025 Blogger Survey : 21% of bloggers report strong results (808 respondents): Orbit Media"
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f4ca0380ba951e1ac8f0474679580c13",
+      "text": "DemandSage : Creator Economy Statistics 2026 ."
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "4fccd21de24b98d9093fd25a08533509",
+      "text": "With over 100 million users since its 2016 public launch, it is the most widely adopted all-in-one workspace on the market."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "b1ba1d6e687106a5eac6303387eee70d",
+      "text": "The company generates an estimated $300 million or more in annual recurring revenue ( Sacra, 2024 )."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "4653546e00a7a2e1ca480ba36c833c60",
+      "text": "Teams using Notion reported a 25% reduction in tool sprawl compared to using separate apps for similar tasks ( Notion case studies, 2024 )."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "e745e0c771e6a47143d07a8c09cc1b82",
+      "text": "Notion claims that over 50% of paid workspace users now use AI features regularly ( Notion, 2024 )."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f1679730d5b297fcb7b83e2c3afdf7e8",
+      "text": "The Plus plan at $10/month ($8 billed annually) hits the sweet spot for most creators who need file uploads and collaboration ( Notion Pricing, 2026 )."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "80b1b6d2a9477b0617de5cebe5e9d360",
+      "text": "Despite its 100 million users, the platform has persistent weaknesses that show up consistently in user reviews on G2 and Capterra ( G2, 2026 )."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "1406b64024243ed5c50227424c7926b8",
+      "text": "Notion has surpassed 100 million users worldwide ( Notion, 2024 )."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "2d38b01278b843928c8a431c7b6a9530",
+      "text": "Notion has 100 million users."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "3e552ff19d49e17b96e11d509a7b33b8",
+      "text": "Kajabi : State of Creators \u201924 Report ."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f4ca0380ba951e1ac8f0474679580c13",
+      "text": "DemandSage : Creator Economy Statistics 2026 ."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6a01f6c294132b37f0483f853406ac85",
+      "text": "HubSpot : Marketing Statistics 2025 ."
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "162fa06f9ef399d8dee14c63c350542c",
+      "text": "Is Notion worth it for solo creators in 2026?"
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "002c1b75d6b15dcabe16c37d196dc322",
+      "text": "How does Notion compare to Obsidian?"
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "4bde06b49924d0e862621b970049b7c1",
+      "text": "Is Notion AI worth the extra $10/month?"
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "aabce3cb7469be631d39e83cf95d8f0d",
+      "text": "What are the biggest drawbacks of Notion?"
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "8f1475907239c58a878595f32b207591",
+      "text": "Can you use Notion as a full content management system?"
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "c93080fc947328f37e169b49a4cff67f",
+      "text": "Tracking pays off: creators who track engagement grow their audiences 3.2x faster, and 72% now track performance regularly, up from 54% in 2022 ( Influencer Marketing Hub, 2025 )."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "e506fd46932802a811b7442ea6f2e69b",
+      "text": "Organic search drives 53% of all website traffic on average ( BrightEdge, 2025 ); if 80% of yours comes from one social platform, that is a dangerous dependency."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "dc4c71c9058553ae224b94b0821b5554",
+      "text": "Research from Influencer Marketing Hub shows that 72% of creators now track performance metrics regularly, up from 54% in 2022, and those who track engagement rates grow their audiences 3.2x faster ( Influencer Marketing Hub, 2025 )."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "58594d82ae4060cd50828346b880d4e4",
+      "text": "Meanwhile, Forrester found that companies using data tools are 58% more likely to hit revenue goals and 162% more likely to surpass them ( Forrester Consulting, 2025 )."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "2225477872232434dbbb5e1bbe582943",
+      "text": "WordPress powers 43.5% of all websites globally ( W3Techs, 2025 ), and over 2 million WordPress sites already run GA4 ( Analyzify/BuiltWith, 2025 ), so I will cover that first, then other platforms."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "563593795c734b9d1f177fc163663c15",
+      "text": "A HubSpot survey found that 36% of marketers struggle to understand the data their analytics tools provide ( HubSpot State of Marketing, 2025 )."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "ada877a7246781bc88ea5500d28d8e40",
+      "text": "Organic search drives 53% of all website traffic on average ( BrightEdge, 2025 ), but many creators never check if their site matches that benchmark."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "924d3bb3c09b9a96b111344495887050",
+      "text": "Organic search drives 53% of all website traffic ( BrightEdge, 2025 ), and social analytics miss that entirely."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6a01f6c294132b37f0483f853406ac85",
+      "text": "HubSpot : Marketing Statistics 2025 ."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f4ca0380ba951e1ac8f0474679580c13",
+      "text": "DemandSage : Creator Economy Statistics 2026 ."
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "e52f7e38a0e033722e1f013a7843bc9d",
+      "text": "Is Google Analytics 4 free for creators?"
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "c666c87df705f577a0b9327804de1450",
+      "text": "How long does it take to set up Google Analytics 4?"
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "1ff6be889846573bfc6c5463629347d3",
+      "text": "What is the difference between GA4 and Universal Analytics?"
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "1e13a680c0318fbecd568eddfa2d10ac",
+      "text": "Do I need Google Analytics if I already use social media analytics?"
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "a41324f0bfc92f8ec984266ce4310c39",
+      "text": "Can I install GA4 on any website platform?"
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "e98c6c2b82af6ed27f4de86212efcd03",
+      "text": "Rating: 7.2 out of 10. Real tool, real time savings, fair pricing at the lower tiers."
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "b643bfca54a9d26b463413d0c794f5e8",
+      "text": "Repurpose.io earns 7.2 out of 10."
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "05db2a7e411c46636105a209d65c21cf",
+      "text": "The competitive landscape for video repurposing has gotten crowded."
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "7bb6a1fb6519a3f8ecedf09a6595697a",
+      "text": "For working professionals building side income alongside a day job, this is the highest-leverage subscription on the stack."
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "a857d007b39e6d3153f80d5edeee8db2",
+      "text": "If you produce video content for 3 or more platforms and your time is worth more than $5 per hour, Repurpose.io is one of the highest-leverage tools in a creator stack."
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "d97623d172f087d9640da9acd38830ff",
+      "text": ""
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "f513c2947934475473fb1b30359a916c",
+      "text": "I self-host n8n on a Hostinger VPS, and it costs me roughly $0.13 per published post in API and compute. That number is great. The hidden cost is maintenance time. I have spent evenings chasing a silent token-truncation bug that quietly cut off my AI output with no error at all. A managed platform would have spared me that."
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 2,
+      "md5": "ccf9c7a33b01de4d080b0aca461e000b",
+      "text": "Where each one bit me, and where it falls short"
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "23fc3d36660d3ca4fe33784760c1adb3",
+      "text": "Running n8n in production taught me its rough edges the hard way. Beyond the silent token-truncation bug, I got accounts banned for posting too fast through automated social workflows. That was my mistake in pacing, not n8n\u2019s fault directly, but the tool happily let me do it."
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "9be078cdf74797779a9512481c35cad6",
+      "text": "I run n8n myself at roughly $0.13 per post, and I would not trade it back."
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "bd7d14e88ce8c74bfa15eeb4d3dc8167",
+      "text": "Is n8n cheaper than Make.com?"
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "b06816b2edabddd0d8c253a459b50d7b",
+      "text": "Can you self-host Make.com?"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "e92b9993eb1cffcc5d45a568dffe4771",
+      "text": "The automation did not create traffic. It nearly destroyed it: the early AI output got the site functionally deindexed, and recovery meant serving 27 fabricated posts as 410 Gone and de-fabricating about 25 more."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "fd73ee334c7a1d26e407412b6a46731d",
+      "text": "I automated my blog with n8n while working full shifts as a chef, and the automation nearly killed the site. My organic traffic went to near-zero, Google\u2019s helpful-content systems quietly suppressed the whole domain, and I had to delete 27 posts to start digging out. Here are the actual receipts, including the parts that embarrass me."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 2,
+      "md5": "92c7b68e5f05ce88b386896d877f6380",
+      "text": "What did I actually build, and what did it cost?"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "3346cea3a11ca48cf69b36e50f0d8d4e",
+      "text": "My n8n pipeline builds a complete blog post from one keyword every 2 days for about $0.13 per post (a Flux featured image is roughly $0.025, the rest is LLM calls)."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "9d38276e25cb6438b7e02e1ad7265621",
+      "text": "My n8n pipeline builds a complete blog post from one keyword every 2 days for about $0.13 per post (a Flux featured image is roughly $0.025, the rest is LLM calls)."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "74b02fd3859d92dfab9419eacb5da238",
+      "text": "Side-hustle income is smaller than the hype suggests: the median side hustler earns just $200/month ( Bankrate, 2025 ), and 28% earn $1 to $50."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "fca50b5e2f32c83429691afb6cd1c583",
+      "text": "Side-hustle income is smaller than the hype suggests: the median side hustler earns just $200/month ( Bankrate, 2025 ), and 28% earn $1 to $50."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f35f33e6b19a17bb3057d169e79ef4ea",
+      "text": "I built a self-hosted n8n pipeline that turns one keyword into a finished, scheduled blog post for about $0.13 each , running every 2 days on a Hostinger VPS."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "060e9c08a0aa9a67319225f5243c4666",
+      "text": "That price is real and small because the expensive part, a Flux-generated featured image, costs roughly $0.025."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "ac41ef04f5063a8ab0a6978c9f43cbdb",
+      "text": "The company raised a $180M Series C in October 2025 at a $2.5B valuation , on tenfold revenue and sixfold user growth in the prior year ( n8n Blog, 2025 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "9f3354102e775f5eec1a1e3b351bc918",
+      "text": "A self-hosted n8n pipeline can produce a complete blog post, charts, FAQ, schema, and a featured image for roughly $0.13 per post, with image generation around $0.025."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "69ffb06aff968fd24d74f8d80977edef",
+      "text": "The tool maker n8n raised a $180M Series C at a $2.5B valuation in October 2025 ( n8n Blog, 2025 ), proof the category is real, not that it works for you."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "133673de88227ba58a8b3101120ba1ad",
+      "text": "A self-hosted n8n pipeline can produce a complete blog post, charts, FAQ, schema, and a featured image for roughly $0.13 per post, with image generation around $0.025. The tool maker n8n raised a $180M Series C at a $2.5B valuation in Octob"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "16e2524f57578c77c8b26640e2efba51",
+      "text": "The automation nearly deindexed the site because the early output was AI slop, and Google\u2019s helpful-content systems suppress low-effort AI content fast, especially on a brand-new domain with no authority."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "432c2149c1b11d5b0fb88ffd637e6f45",
+      "text": "Organic traffic went to near-zero."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f7135345c989dd6ac21596b9310e1560",
+      "text": "The site was functionally deindexed, which means it technically existed but ranked for nothing."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "af16ab3eb05042ea42bba2bda907f6b1",
+      "text": "As of Q4 2025 and Q1 2026, AI-generated articles slightly passed human-written ones at 50.9% of newly published articles , up from roughly 10% in late 2022 ( Graphite, 2026 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "9135f09a750616122dc49378588c7b46",
+      "text": "The pipeline had auto-written a fabricated \u201c$3,200/month income\u201d claim across the site, a number I never earned."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "efaa354264ae6e544eb9aa925cc083cf",
+      "text": "The FTC banned Ascend Ecom after alleging its \u201ccutting edge\u201d AI passive-income claims defrauded consumers of at least $25 million ( FTC, 2025 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "5d7b23432e7f6297d218952b29ef6a16",
+      "text": "I deleted 27 fabricated or templated posts and served them as 410 Gone so Google would drop them cleanly."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "e1373a1d6c94ddc6e7106fe024500219",
+      "text": "I de-fabricated about 25 more."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "b7fe1b2cfe169d94d40bc84253713886",
+      "text": "I purged the fake income claim everywhere it had been auto-injected."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "b9f59ae027709b19a7e556c67e26e8cf",
+      "text": "A brand-new site with domain rating near 1 was functionally deindexed after publishing automated AI content, because Google\u2019s helpful-content systems suppress low-effort AI pages."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "d830cdcff77bfc4fe623c747df012fc8",
+      "text": "Recovery required deleting 27 fabricated posts as 410 Gone and removing a fabricated income claim."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "240cd613a2e31618440e4f2a9b5c3115",
+      "text": "AI content now makes up 50.9% of new articles ( Graphite, 2026 ), so low-effort output blends into noise Google actively buries."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "65173f94260bc36f879a6611f184b3b0",
+      "text": "A brand-new site with domain rating near 1 was functionally deindexed after publishing automated AI content, because Google\u2019s helpful-content systems suppress low-effort AI pages. Recovery required deleting 27 fabricated posts as 410 Gone a"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "faba6e81bd19d10ec4ff3ed27891b042",
+      "text": "Recovering a deindexed AI-content site required two quality gates, not more automation: an in-pipeline gate that blocks AI-tell phrases, missing schema, fewer than four sources, and undisclosed affiliate links, plus a daily pre-publish gate that fact-checks sources, detects cannibalization, and demotes failing posts to draft."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "7d049342590e741e37bb67d18f2f6065",
+      "text": "McKinsey found current technology could in theory automate about 57% of US work hours , but that is a ceiling, not what anyone actually reclaims ( McKinsey via Fortune, 2025 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "ba4008f20ed42f1eda34d8d13fcecb44",
+      "text": "Side-hustle participation in the US has fallen to 33% in 2026, down from 44% in 2022 ( LendingTree, 2026 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "1804d44054f64863f79aaa3343266c88",
+      "text": "And most people are not chasing freedom: 69% of side hustlers say they would prefer one main income source if they could have it ( LendingTree, 2026 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "9aa703388071b5b8415f9c92a62198cf",
+      "text": "In 2024, 20% of US adults did gig work in the past month, and 41% of gig-active adults said their income varied month to month ( Federal Reserve, 2025 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6425ffa693272493bd8ff13c62e7e5b4",
+      "text": "The side-hustle prize is modest: US participation fell to 33% in 2026 from 44% in 2022, and 69% would prefer one main income source ( LendingTree, 2026 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "09e19d129c37bd6bfe71ffa748316218",
+      "text": "The median side hustler earns just $200/month while the average is $885, a gap driven by a few high earners, and 28% earn only $1 to $50 ( Bankrate, 2025 )."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "e933b1c2c33baa36ba3d3b047931a0db",
+      "text": "With the median side hustler earning $200/month and 28% earning $1 to $50 ( Bankrate, 2025 ), attention is the scarce resource."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "9694c860b9c07176e9719b8d26bc7da0",
+      "text": "My early automation nearly got my site deindexed, so I would not automate writing or research without a human reading every output first."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6e8d31212c313a90ef8bfe67db570993",
+      "text": "Self-hosted n8n is free as software, so my real cost is the work it triggers, about $0.13 per blog post on my pipeline."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "db939106487edb221c05b6c154504f53",
+      "text": "Roughly $0.025 of that is a Flux featured image, and the rest is LLM calls."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "271a190417340e8577f382fb7f2b1cd2",
+      "text": "AI articles now make up 50.9% of new content ( Graphite, 2026 ), so low-effort pages blend into noise Google buries."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "db719c9974599432a01dae6dc4f77e73",
+      "text": "I recovered by adding two quality gates, fact-checking sources, deleting 27 fabricated posts, and reading every post before it ships."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "bcd4c7256190d6c638ec26d03028e2d6",
+      "text": "Those are the parts where machine errors do real damage, like the fabricated \u201c$3,200/month\u201d income claim my pipeline once wrote across the site."
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "59e7ac7130bc6e17cb4da873e9675c70",
+      "text": "0%"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "1e31076cc619edc84a4d455a5b50e32d",
+      "text": "15%"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "93414126df22db38e0683b3a4034b24b",
+      "text": "30%"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "21dda2478142372482a7bbb77db2ff84",
+      "text": "45%"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "2cc66413f8e7655e8814864289476c94",
+      "text": "60%"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "9fc116516f1766899c03b302b8463cda",
+      "text": "~10%"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "omit-svg",
+      "reason": "verification unavailable",
+      "md5": "89f7639004c78fcefec707d7e626c5da",
+      "text": "50.9%"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "764b3a0b527e51da833d5292848ba978",
+      "text": "Is n8n worth it for a side hustle?"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "38e11beba81fcb0cd92adad2bf5724a1",
+      "text": "How much does n8n cost to run?"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "6a4df76b06ba4090c597468695255231",
+      "text": "Should beginners pick n8n or Make.com?"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "f3900485ab6f225b5effaf3d267c4039",
+      "text": "Can you automate a blog without getting penalized?"
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "8d1d703c41f09bfa53adc70645f650d0",
+      "text": "What should you never automate in a side hustle?"
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "6cd8ecf06f1e89a8f8a11f35bcc689a3",
+      "text": "The drafting, imaging, and posting are partly automated with n8n on a VPS at roughly $0.13 per post. So I am not pitching from the cheap seats. I am telling you what broke."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "a6bd7a33767a94dcdd9b3c585edf7f92",
+      "text": "automated with n8n at about $0.13 per post and human-edited on every word."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "adb3c79b212922fe943c394b44732690",
+      "text": "The median US side hustler earns $200/month, and 28% earn just $1-$50 ( Bankrate , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "5cbc6f44b4be81da0e840c9aee00aff6",
+      "text": "The FTC banned Ascend Ecom after it defrauded people of at least $25 million ( FTC , 2025)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "67e641d0592bf6b0860a5422c395e54b",
+      "text": "The honest baseline before you read another \u201cpassive income\u201d pitch: the median US side hustler earns just $200 a month ( Bankrate , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "2eb89dd4669b3f1ac6685151902c446b",
+      "text": "The median side hustler earns $200/month and the single largest earnings group, 28% of people, takes home just $1-$50 ( Bankrate , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "76ee1094cb67680ce9eb3af2ff36b96e",
+      "text": "Side-hustle participation actually fell to 33% in 2026, down from 38% in 2025 and 44% in 2022, and 69% of side hustlers say they would rather have a single primary income source if they could ( LendingTree , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "23adfda3b3060b2ec7f430b117008716",
+      "text": "It is not one where AI replaces the skill and prints money while you sleep."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "06c702ebcfb62f08f1f813f0a15e2525",
+      "text": "The median US side hustler earns just $200 per month, and 28% earn only $1-$50, the largest single earnings category ( Bankrate , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "f19eaf0eec261b799ab36d0ae947c5b6",
+      "text": "Meanwhile 69% of side hustlers say they would prefer one primary income source if given the option ( LendingTree , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "a635a177e669664cff3d392103d8e52c",
+      "text": "The median US side hustler earns just $200 per month, and 28% earn only $1-$50, the largest single earnings category ( Bankrate , 2026). Meanwhile 69% of side hustlers say they would prefer one primary income source if given the option ( Le"
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "0ed77a2c43100e57018aca70571d345b",
+      "text": "The grounding number stays the same: the average side hustler makes $885/month, but the median is $200, so the average is dragged up by a small number of high earners ( Bankrate , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "6f4a28fe8dbf796b51ce7805d1b36fc0",
+      "text": "EFA 2026 rates put copyediting at $40-$75/hr, proofreading at $35-$65/hr, and writing at $50-$188/hr ( EFA , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "40c68ca08c4d1ddec9e854cdfded0582",
+      "text": "WrayWest\u2019s own publishing pipeline runs on n8n on a VPS at about $0.13 per post, so this is lived-experience territory for me."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "90e560d93e7837c96e35cdc0eb91a327",
+      "text": "Average VA pay is $19.45/hr in 2026, with a 10th-90th percentile range of $12.21-$29.66/hr ( PayScale , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "48a932f895758c0ea8d7be5d098599c1",
+      "text": "Part-time online tutors working 5-15 hrs/week typically land in that range, and Wyzant tutors keep 75% after a 25% platform fee (per Wyzant\u2019s published fee structure), for effective rates commonly around $20-$27/hr against tutoring\u2019s ~$26.60/hr average ( Indeed , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "4a80cdc629cfb40158d7bcdf4c6ff1f4",
+      "text": "Etsy print-on-demand runs thin margins, often around 20% net after fees, and most new shops earn only $50-$500 in early months; sustained $1,000+/month usually takes a large, well-optimized catalog and months of iteration ( Printify , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "2c5662043109212937650dd9e19dc0a9",
+      "text": "The agency banned Ascend Ecom and its owners from business-opportunity marketing after they made false \u201ccutting edge\u201d AI passive-income claims and defrauded consumers of at least $25 million ( FTC , 2025)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "e1e5558724be27160d9d41a9d3f8e4d8",
+      "text": "The reality is a $200/month median ( Bankrate , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "889892691fc351b6b2bfa21b822efa7c",
+      "text": "The FTC banned Ascend Ecom from business-opportunity marketing in June 2025 over false \u201ccutting edge\u201d AI passive-income claims after the operation defrauded consumers of at least $25 million, charging tens of thousands per AI-run store plus more for inventory ( FTC , 2025)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit-element",
+      "reason": "verification unavailable",
+      "md5": "03043cc3ea13065f0255f38703882257",
+      "text": "The FTC banned Ascend Ecom from business-opportunity marketing in June 2025 over false \u201ccutting edge\u201d AI passive-income claims after the operation defrauded consumers of at least $25 million, charging tens of thousands per AI-run store plus"
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "cd685f9d54d694c189348434db0c0869",
+      "text": "Remember that 69% of side hustlers would prefer a single primary income if they could ( LendingTree , 2026), which means your goal is a modest top-up, not a second job that eats your life."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "ebffddd36fd48f5410f8bf2f990c9525",
+      "text": "The honest number to anchor on is a $200/month median ( Bankrate , 2026), not the five figures in your feed."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "cdb8859ca1f16111b68b62630393b017",
+      "text": "The fantasy \u201cpassive\u201d ones are dominated by fraud, which is why the FTC banned Ascend Ecom after $25 million in consumer harm ( FTC , 2025)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "5de8175027566729e6a27334fa3cbb44",
+      "text": "Tutoring pays $500-$2,000/month part-time, with effective rates around $20-$27/hr after platform fees ( Indeed , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "omit",
+      "reason": "verification unavailable",
+      "md5": "08fd70c91716cf1ccb28e809fd4c4b91",
+      "text": "The median US side hustler earns $200/month and 28% earn only $1-$50, the largest single group ( Bankrate , 2026)."
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "c3a284133ed1ca9e760a1710f25673ab",
+      "text": "Do AI side hustles actually work?"
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "aaffb399c34ec86f660cd55ca0204cf1",
+      "text": "What is the most realistic AI side hustle?"
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "9b5fbea9e26b7b8f6d1c1c99a51d358a",
+      "text": "Can you make passive income with AI?"
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "e74c56dfa464c9b22af9981ea9def223",
+      "text": "What is the best AI side hustle for beginners?"
+    },
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "action": "faq-sync",
+      "reason": "visible answer is the schema text",
+      "md5": "98fc1dc0250d33caf5c6163c33d67955",
+      "text": "How much can you realistically make?"
+    },
+    {
+      "page": "scoring-methodology.html",
+      "action": "replace",
+      "reason": "narrow correction or removal",
+      "count": 1,
+      "md5": "b1bb76462407eceba4a34518458bca6b",
+      "text": "Does it work consistently? We test each tool over a minimum of 30 days of real use before scoring."
+    }
+  ]
+}

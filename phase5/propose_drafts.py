@@ -158,6 +158,16 @@ BANNED_TOKENS = (
     "3-7%",
     "10-15%",
     "68% of creators cite algorithmic",
+    "$0.13",
+    "$0.025",
+    "deindexed",
+    "fabricated",
+    "410 gone",
+    "de-fabricat",
+    "near-zero",
+    "fake income",
+    "90 minutes per piece",
+    "from 90 minutes",
     "40.1%",
     "30% of revenue",
     "37% of all email",
@@ -205,19 +215,19 @@ def entry_bounds(html):
     return i, j
 
 
-def stash_blocks(html, pattern):
+def stash_blocks(html, pattern, token):
     blocks = []
 
     def repl(match):
         blocks.append(match.group(0))
-        return "%%BLOCK{}%%".format(len(blocks) - 1)
+        return "%%{}{}%%".format(token, len(blocks) - 1)
 
     return re.sub(pattern, repl, html, flags=re.I), blocks
 
 
-def restore_blocks(html, blocks):
+def restore_blocks(html, blocks, token):
     for n, block in enumerate(blocks):
-        html = html.replace("%%BLOCK{}%%".format(n), block, 1)
+        html = html.replace("%%{}{}%%".format(token, n), block, 1)
     return html
 
 
@@ -254,7 +264,7 @@ def keep_sentence(text, raw):
         return True
     if "creatorspotlight.com/p/monetization-report" in href and "46.8" not in text and "/month" not in low and "per month" not in low:
         return True
-    if "make.com" in href:
+    if ("$810.95" in text or "$17.77" in text) and "57.55" not in text and "$0.13" not in text:
         return True
     return False
 
@@ -289,7 +299,6 @@ def should_drop(text, raw):
             "netinfluencer.com",
             "billiondollarboy.com",
             "creatorspotlight.com/p/monetization-report",
-            "make.com",
             "support.google.com",
             "developers.google.com",
             "senders.yahooinc.com",
@@ -308,7 +317,7 @@ def split_sentences(fragment):
 
 
 def filter_fragment(fragment, log, page):
-    if "%%BLOCK" in fragment:
+    if "%%SCRIPT" in fragment or "%%STYLE" in fragment:
         return fragment
     parts = split_sentences(fragment)
     kept = []
@@ -503,8 +512,84 @@ def apply_exact(html, log, page):
             "Default is 30 percent. Not a sourced tax rate.",
         ),
         (
-            'rel="nofollow sponsored noopener"',
-            'rel="noopener"',
+            "<p>I self-host n8n on a Hostinger VPS, and it costs me roughly $0.13 per published post in API and compute. That number is great. The hidden cost is maintenance time. I have spent evenings chasing a silent token-truncation bug that quietly cut off my AI output with no error at all. A managed platform would have spared me that.</p>",
+            "<p>Some posts on this site were made with n8n. Make is researched only. This site has not used Make hands-on, and Zapier has not been used.</p>",
+        ),
+        (
+            "Where each one bit me, and where it falls short",
+            "Where the research falls short",
+        ),
+        (
+            "The drafting, imaging, and posting are partly automated with n8n on a VPS at roughly $0.13 per post. So I am not pitching from the cheap seats. I am telling you what broke.",
+            "Some posts on this site were made with n8n.",
+        ),
+        (
+            "automated with n8n at about $0.13 per post and human-edited on every word.",
+            "Some posts on this site were made with n8n.",
+        ),
+        (
+            "I have generated $14 in new commission off 105 leads. ",
+            "",
+        ),
+        (
+            "Its card shows the $810.95 lifetime receipt and the $0.13-per-lead math.",
+            "Its card shows the $810.95 lifetime receipt.",
+        ),
+        (
+            "which makes it the stronger of the two free-traffic-exchange-adjacent platforms I have tested.",
+            "which makes it the stronger of the two free-traffic-exchange-adjacent platforms in this comparison. That is promoter experience, not product use.",
+        ),
+        (
+            "Running n8n in production taught me its rough edges the hard way. Beyond the silent token-truncation bug, I got accounts banned for posting too fast through automated social workflows. That was my mistake in pacing, not n8n&#8217;s fault directly, but the tool happily let me do it.",
+            "Some posts on this site were made with n8n.",
+        ),
+        (
+            "The automation did not create traffic. It nearly destroyed it: the early AI output got the site functionally deindexed, and recovery meant serving <strong>27 fabricated posts as 410 Gone</strong> and de-fabricating about 25 more.",
+            "Some posts on this site were made with n8n.",
+        ),
+        (
+            "<p>I automated my blog with n8n while working full shifts as a chef, and the automation nearly killed the site. My organic traffic went to near-zero, Google&#8217;s helpful-content systems quietly suppressed the whole domain, and I had to delete 27 posts to start digging out. Here are the actual receipts, including the parts that embarrass me.</p>",
+            "<p>Some posts on this site were made with n8n. Make is researched only, and Zapier has not been used.</p>",
+        ),
+        (
+            "What did I actually build, and what did it cost?",
+            "What n8n can do on a side hustle",
+        ),
+        (
+            "Every blog post on WrayWest starts as a Notion outline. It is the closest thing I have to a second brain. Free tier is more than enough for solo creators. Skip the fancy templates from influencers and build your own simple content pipeline first.",
+            "Notion is researched, not hands-on use on this site. The free tier is the one listed. No personal workflow is claimed.",
+        ),
+        (
+            "Not perfect, but cuts my repurposing time from 90 minutes per piece to about 20.",
+            "Repurpose.io is researched, not hands-on use on this site.",
+        ),
+        (
+            "I use it for featured images, social graphics, and lead magnets. Not as polished as Canva, but it pays for itself in roughly 4 months of typical Canva Pro pricing.",
+            "ClickDesigns is researched, not hands-on use on this site.",
+        ),
+        (
+            "The backbone of my daily workflow.",
+            "Researched, not hands-on use on this site.",
+        ),
+        (
+            "Yes. Most tools listed have a free or freemium tier I have tested. Systeme.io, Notion, Kit, TradingView, Robinhood, and Moomoo all have usable free tiers. Make.com has one too, but I have not tried it hands-on.",
+            "Yes. Most tools listed have a free or freemium tier. Notion and Kit are researched, not hands-on use. Make.com is researched only and has not been used. Zapier has not been used.",
+        ),
+        (
+            "Does it work consistently? We test each tool over a minimum of 30 days of real use before scoring.",
+            "Does it work consistently? Used tools can be scored from hands-on use. Researched tools are not scored as if they had been used.",
+        ),
+        (
+            "Rating: 7.2 out of 10. Real tool, real time savings, fair pricing at the lower tiers.",
+            "Researched, not hands-on use on this site.",
+        ),
+        (
+            "Repurpose.io earns 7.2 out of 10. ",
+            "Repurpose.io is researched, not hands-on use on this site. ",
+        ),
+        (
+            "The competitive landscape for video repurposing has gotten crowded.",
+            "Several other tools do this job.",
         ),
         (
             "What tasks take 80% of your energy but generate 20% of your results?",
@@ -648,22 +733,25 @@ def sync_faq(html, log, page):
     return re.sub(r"<script\b[^>]*type=\"application/ld\+json\"[^>]*>[\s\S]*?</script>", repl_script, html, flags=re.I)
 
 
-def propose(page, log):
+def propose(page, log, out_dir=None, entry_only_exact=False):
     src = os.path.join(SRC, page)
     html = open(src, encoding="utf-8", errors="replace").read()
     before_entry_start, before_entry_end = entry_bounds(html)
     before_entry = html[before_entry_start:before_entry_end]
-    html = apply_exact(html, log, page)
+    if entry_only_exact:
+        html = html[:before_entry_start] + apply_exact(before_entry, log, page) + html[before_entry_end:]
+    else:
+        html = apply_exact(html, log, page)
     start, end = entry_bounds(html)
     region = html[start:end]
     # Leave style, non-FAQ scripts, and forms byte-stable inside the entry.
-    region_wo_scripts, scripts = stash_blocks(region, r"<script\b[\s\S]*?</script>")
-    region_wo_all, styles = stash_blocks(region_wo_scripts, r"<style\b[\s\S]*?</style>")
+    region_wo_scripts, scripts = stash_blocks(region, r"<script\b[\s\S]*?</script>", "SCRIPT")
+    region_wo_all, styles = stash_blocks(region_wo_scripts, r"<style\b[\s\S]*?</style>", "STYLE")
     filtered = filter_region(region_wo_all, log, page)
     filtered = filter_leaf_divs(filtered, log, page)
     filtered = strip_svg_claims(filtered, log, page)
-    filtered = restore_blocks(filtered, styles)
-    filtered = restore_blocks(filtered, scripts)
+    filtered = restore_blocks(filtered, styles, "STYLE")
+    filtered = restore_blocks(filtered, scripts, "SCRIPT")
     html = html[:start] + filtered + html[end:]
     html = sync_faq(html, log, page)
     # Kit stays unsponsored. Make stays sponsored. The exact replace above
@@ -683,8 +771,9 @@ def propose(page, log):
     if html2 != html:
         log.append({"page": page, "action": "kit-rel", "reason": "Kit link stays unsponsored", "md5": md5("kit-rel"), "text": "kit.com sponsored removed"})
         html = html2
-    os.makedirs(OUT, exist_ok=True)
-    dest = os.path.join(OUT, page)
+    dest_root = out_dir or OUT
+    os.makedirs(dest_root, exist_ok=True)
+    dest = os.path.join(dest_root, page)
     open(dest, "w", encoding="utf-8").write(html)
     after_start, after_end = entry_bounds(html)
     return {
@@ -713,5 +802,52 @@ def main():
         print(f"{count:3} {page}")
 
 
+PHASE6 = [
+    "tools.html",
+    "resources.html",
+    "blog_leadsleap-review-honest-2026.html",
+    "blog_olsp-system-review-2026.html",
+    "blog_systeme-io-review-all-in-one-platform.html",
+    "blog_dataforseo-review.html",
+    "blog_hostinger-horizons-review-ai-website-builder.html",
+    "blog_notion-review-creator-workspace-2026.html",
+    "blog_google-analytics-creators-setup-guide.html",
+    "blog_repurpose-io-content-automation.html",
+    "blog_make-vs-n8n-side-hustlers.html",
+    "blog_n8n-side-hustle-automation.html",
+    "blog_ai-side-hustles-that-work.html",
+    "scoring-methodology.html",
+]
+
+PHASE7 = [
+    "blog_best-side-hustles-2026.html",
+    "blog_affiliate-marketing-side-hustle.html",
+    "blog_freelance-writing-side-hustle.html",
+    "blog_freelancing-as-creator-trading-time-for-money.html",
+    "blog_how-to-price-freelance-services-day-job.html",
+    "freelance-rate-calculator.html",
+]
+
+
+def run_group(names, out_dir, manifest_path):
+    log = []
+    pages = []
+    for name in names:
+        pages.append(propose(name, log, out_dir=out_dir, entry_only_exact=True))
+    os.makedirs(os.path.dirname(manifest_path), exist_ok=True)
+    open(manifest_path, "w", encoding="utf-8").write(json.dumps({"pages": pages, "edits": log}, indent=2))
+    print(out_dir, "pages", len(pages), "edits", len(log))
+
+
+def phase67():
+    root = os.path.dirname(os.path.abspath(__file__))
+    run_group(PHASE6, os.path.join(root, "fixtures", "phase6"), os.path.join(root, "fixtures", "phase6-manifest.json"))
+    run_group(PHASE7, os.path.join(root, "fixtures", "phase7"), os.path.join(root, "fixtures", "phase7-manifest.json"))
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "phase67":
+        phase67()
+    else:
+        main()

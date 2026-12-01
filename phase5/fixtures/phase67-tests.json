@@ -1,0 +1,125 @@
+{
+  "failures": 0,
+  "results": [
+    {
+      "page": "blog_ai-side-hustles-that-work.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_dataforseo-review.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_google-analytics-creators-setup-guide.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_hostinger-horizons-review-ai-website-builder.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_leadsleap-review-honest-2026.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_make-vs-n8n-side-hustlers.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_n8n-side-hustle-automation.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_notion-review-creator-workspace-2026.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_olsp-system-review-2026.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_repurpose-io-content-automation.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_systeme-io-review-all-in-one-platform.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "resources.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "scoring-methodology.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "tools.html",
+      "group": "phase6",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_affiliate-marketing-side-hustle.html",
+      "group": "phase7",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_best-side-hustles-2026.html",
+      "group": "phase7",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_freelance-writing-side-hustle.html",
+      "group": "phase7",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_freelancing-as-creator-trading-time-for-money.html",
+      "group": "phase7",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "blog_how-to-price-freelance-services-day-job.html",
+      "group": "phase7",
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "page": "freelance-rate-calculator.html",
+      "group": "phase7",
+      "status": "PASS",
+      "problems": []
+    }
+  ]
+}
